@@ -1,4 +1,4 @@
-# How to make an Configure folder
+## How to make an Configure folder
 ### Uma pasta de configuração e aonde estara sua playlist, musicas personalizadas, Personalização, etc
 
 ***
